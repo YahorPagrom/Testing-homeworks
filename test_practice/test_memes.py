@@ -33,7 +33,7 @@ def test_validate_meme_data(title, category, likes, expected):
     assert filled_collection == expected
 
 def test_empty_collection(empty_collection):
-    assert empty_collection.memes == [], 'Memes collection is not empty'
+    assert empty_collection.memes == [], 'Memes collection is not emptyy'
 
 def test_memes_collection(memes_collection):
     assert memes_collection.memes != [], 'Memes collection is empty'
